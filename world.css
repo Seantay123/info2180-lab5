@@ -1,1 +1,5 @@
 /* Add your own styles */
+body { font-family: Arial, sans-serif; padding: 20px; }
+table { border-collapse: collapse; width: 100%; margin-top: 10px; }
+th, td { padding: 8px; text-align: left; border: 1px solid #ddd; }
+#result { margin-top: 12px; }
